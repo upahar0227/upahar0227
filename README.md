@@ -17,53 +17,6 @@ My interests include Artificial Intelligence, Machine Learning, Cloud Computing,
 
 ---
 
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-
-
-
-\
-
-
-### Salesforce Development
-
-
-\
-
-
-- Apex, Triggers, and Visualforce
-- Lightning Web Components (LWC) and Aura
-- Salesforce Flows and Process Automation
-- Custom Objects, Validation Rules, and Reports
-- REST/SOAP API Integrations
-- Data Migration and Data Management
-
-### AI, Machine Learning & Data Science
-
-
-
-\
-
-
-- Supervised and Unsupervised Learning
-- Neural Networks and Deep Learning
-- Natural Language Processing
-- Recommendation Systems
-- Data Preprocessing and Analysis
-
-### Web Development & Tools
-
-
-
-
-
-\
-
-
----
-
 ## 🚀 Featured Projects
 
 ### 🎬 AI Movie Recommender
@@ -91,14 +44,6 @@ Exploring practical applications of machine learning, including neural networks,
 ## 📜 Certifications
 
 - 🏅 Salesforce AI Associate – Salesforce
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=upahar0227&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=upahar0227\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=upahar0227&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=upahar0227\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=upahar0227&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=upahar0227\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
 
 ---
 
