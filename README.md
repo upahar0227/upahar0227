@@ -10,8 +10,8 @@ My interests include Salesforce Development, Artificial Intelligence, Machine Le
 
 - 🎓 **Education:** Master's in Computer Science @ Lakehead University
 - 💻 **Experience:** Salesforce Development & Software Engineering
-- 🌱 **Currently Learning:** Advanced Machine Learning, Deep Learning, Cloud Computing & AI
-- 🔭 **Interested In:** AI-powered applications, intelligent automation, and scalable software systems
+- 🌱 **Currently Learning:** Advanced Machine Learning, Cloud Computing & AI
+- 🔭 **Interested In:** AI-powered applications, Salesforce Development, and scalable software systems
 - 🤝 **Open To:** Collaborations, interesting projects, and software engineering opportunities
 - 📍 **Based In:** Thunder Bay, Ontario, Canada
 
