@@ -6,9 +6,6 @@ I'm a Software Engineer with professional experience in Salesforce development, 
 
 My interests include Salesforce Development, Artificial Intelligence, Machine Learning, Cloud Computing, and Enterprise Software Solutions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/upahar-bhandari-0870b9236/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:upaharbhandari2014@gmail.com)
-
 - 🎓 **Education:** Master's in Computer Science @ Lakehead University
 - 💻 **Experience:** Salesforce Development & Software Engineering
 - 🌱 **Currently Learning:** Advanced Machine Learning, Cloud Computing & AI
@@ -59,6 +56,8 @@ A web-based recruitment platform designed to connect employers with suitable can
 ## 🤝 Let's Connect!
 
 I'm always interested in connecting with developers, technology enthusiasts, and professionals working on innovative software solutions.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/upahar-bhandari-0870b9236/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:upaharbhandari2014@gmail.com)
 
 ---
 
