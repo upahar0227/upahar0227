@@ -11,17 +11,18 @@ My interests include Salesforce Development, Artificial Intelligence, Machine Le
 - 🌱 **Currently Learning:** Advanced Machine Learning, Cloud Computing & AI
 - 🔭 **Interested In:** AI-powered applications, Salesforce Development, and scalable software systems
 - 🤝 **Open To:** Collaborations, interesting projects, and software engineering opportunities
+- ✅ **Availability:** Available for part-time paid work
 - 📍 **Based In:** Thunder Bay, Ontario, Canada
 
 ---
 
 ## 💼 Professional Experience
 
-### Associate Software Engineer — CompilanceQuest Nepal Pvt. Ltd.
+### Associate Software Engineer — Compliancequest Nepal Pvt. Ltd.
 *May 2024 – Dec 2026*
 
-- Configured and customized Salesforce applications (Audit, Controlled Documents, and Complaint modules) to meet client requirements
-- Wrote SOQL queries and followed governor-limit and bulkification best practices
+- Configured, developed, and maintained solutions to meet client requirements using Apex classes and triggers, Salesforce Flow, validation rules, and custom objects, with SOQL and bulk-safe Apex that stays within governor limits
+- Built and maintained Lightning Web Components, Aura Components, and Visualforce pages, improving user experience and functionality for business users
 - Supported CI/CD pipelines, release management, and deployments
 - Took part in code reviews and technical design reviews
 - Applied Salesforce security best practices (profiles, permission sets, field-level security)
