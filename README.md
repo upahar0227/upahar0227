@@ -21,13 +21,16 @@ My interests include Salesforce Development, Artificial Intelligence, Machine Le
 ### Associate Software Engineer — Compliancequest Nepal Pvt. Ltd.
 *May 2024 – Dec 2026*
 
-- Configured, developed, and maintained solutions to meet client requirements using Apex classes and triggers, Salesforce Flow, validation rules, and custom objects, with SOQL and bulk-safe Apex that stays within governor limits
-- Built and maintained Lightning Web Components, Aura Components, and Visualforce pages, improving user experience and functionality for business users
-- Supported CI/CD pipelines, release management, and deployments
-- Took part in code reviews and technical design reviews
-- Applied Salesforce security best practices (profiles, permission sets, field-level security)
-- Performed root-cause analysis and debugging on legacy configurations
-- Collaborated with a globally distributed team and trained clients and peers on new features
+• Partnered with Project Managers, Solution Consultants and clients to turn business requirements into working Salesforce features using Apex classes and triggers, Lightning Web Components, Aura, Visualforce and Flow, in Agile/Scrum sprints with a globally distributed team across the US, India, Canada and Europe, tracking work in Jira, and collaborated with my team lead during sprint planning.
+• Configured and developed solutions to meet client requirements with validation rules and custom objects, using SOQL and writing bulk-safe Apex that stays within governor limits, and wrote Apex test classes for every change to the managed package, including validation rules, Apex classes and methods, triggers and flows.
+• Built REST/SOAP API integrations between Salesforce and external systems, writing REST and SOAP callouts in Apex and Python integrations that transform JSON/XML data.
+• Used Git and GitHub for source control, contributed to deployments across different Salesforce orgs, release management and CI/CD pipelines, and took part in peer code reviews and technical design reviews.
+• Reviewed Salesforce seasonal release notes to identify potential impacts on existing configurations and solutions.
+• Used AI coding assistants (Claude and ChatGPT) to support coding and to understand complex requirements and technical topics.
+• Troubleshot production and test issues through systematic testing, debugging and root-cause analysis, including problems in older configurations built by many contributors, and recommended and carried out fixes. Served on the support team for several months, working production issue tickets from clients and generating debug logs in client and development orgs to diagnose issues, which built strong debugging skills and broad exposure to the problems that arise in Salesforce orgs.
+• Provided ongoing client and end-user support, trained clients and peers on new and updated solutions, and wrote user-facing documentation and knowledge articles.
+• Applied object-oriented programming (OOP) principles in Apex and configured access management and security controls with Salesforce profiles, permission sets and field-level security.
+• Ensured data integrity during migrations by validating, cleansing and migrating data across SQL-based relational databases.
 
 ---
 
