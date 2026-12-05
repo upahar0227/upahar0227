@@ -115,8 +115,6 @@ A web-based recruitment platform designed to connect employers with suitable can
 
 ---
 
----
-
 ## 🤝 Let's Connect!
 
 I'm always interested in connecting with developers, technology enthusiasts, and professionals working on innovative software solutions.
