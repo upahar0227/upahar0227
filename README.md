@@ -34,8 +34,6 @@ I enjoy working across the software development lifecycle — from understanding
 **Additional Skills:** Apex Triggers, Apex Classes, Salesforce Flows, Aura Components, Visualforce, Validation Rules, Custom Objects, Governor Limits, Apex Test Classes, Profiles, Permission Sets, Field-Level Security.
 
 ### Web Development & Frameworks
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### Databases & Integration
