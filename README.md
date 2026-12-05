@@ -95,20 +95,6 @@ Worked on enterprise Salesforce solutions, collaborating with Project Managers, 
 
 ## 🚀 Featured Projects
 
-### 🎬 AI Movie Recommender
-
-An intelligent movie recommendation platform combining recommendation algorithms and sentiment analysis to generate personalized movie suggestions.
-
-**Key Features**
-- Hybrid movie recommendation approach.
-- Sentiment analysis and Natural Language Processing.
-- Personalized movie suggestions.
-- Adaptive recommendation strategy.
-
-**Technologies:** Python, Machine Learning, NLP, Recommendation Systems
-
-🔗 [View Project on GitHub](https://github.com/upahar0227/AI-Movie-Recommender)
-
 ### 💼 Rojgar – Online Job Portal
 
 A web-based recruitment platform designed to connect employers with suitable candidates through skill-based matching and recommendation techniques.
